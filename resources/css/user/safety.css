@@ -1,0 +1,286 @@
+/* General Structure */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0 15rem 0 15rem;
+    gap: 10rem;
+}
+
+/* Introduction Section */
+.intro-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 8rem;
+    gap: 1rem;
+}
+.intro-heading {
+    font-size: 3rem;
+    text-transform: uppercase;
+    color: #FFDE33;
+    font-weight: 900;
+    margin: 0;
+}
+.intro-subdescription {
+    font-size: 1.25rem;
+    font-weight: 500;
+    background-color: #1f2937;
+    color: #FFDE33;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    margin: 0;
+}
+.intro-description {
+    font-size: 1.15rem;
+    font-weight: 300;
+    padding: 0 1rem 0 1rem;
+    margin: 0;
+}
+
+/* Divider Lines */
+.line {
+    background-color: white;
+    width: 100%;
+    height: 1px;
+}
+.line2 {
+    background-color: white;
+    width: 100%;
+    height: 1px;
+}
+
+/* Safety Gear Section */
+.safety-gear-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.safety-gear-heading {
+    font-size: 3rem;
+    background-color: #1f2937;
+    color: #FFDE33;
+    padding: 0.5rem 1rem;
+    box-shadow: 0px 0px 25px 0px rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin: 0;
+}
+.safety-gear-description {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* Safety Gear Cards Section */
+.safety-gear-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.safety-gear-reverse-card {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 4rem;
+}
+.safety-gear-reverse-card:last-child {
+    flex-direction: row;
+}
+.safety-gear-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4rem;
+}
+.safety-gear-image {
+    flex-shrink: 0;
+    width: 500px;
+    height: 300px;
+    border-radius: 1rem;
+}
+.safety-gear-card-description-container-reversal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
+}
+.safety-gear-card-description-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.safety-gear-description-heading {
+    color: #FFDE33;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+}
+.safety-gear-description-content {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+}
+.safety-gear-description-heading-reversal {
+    color: #FFDE33;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+    text-align: right;
+}
+.safety-gear-description-content-reversal {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+    text-align: right;
+}
+
+/* Range Resources Section */
+.range-resources-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.range-resources-heading {
+    font-size: 3rem;
+    text-transform: uppercase;
+    background-color: #1f2937;
+    color: #FFDE33;
+    padding: 0.5rem 1rem;
+    box-shadow: 0px 0px 25px 0px rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    font-weight: 900;
+    margin: 0;
+}
+.range-resources-description {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* Range Resources Cards Section */
+.range-resources-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 3rem;
+}
+.range-resources-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.range-resources-image {
+    flex-shrink: 0;
+    width: 500px;
+    height: 300px;
+    border-radius: 1rem;
+}
+.range-resources-card-description-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+.range-resources-description-heading {
+    color: #FFDE33;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+}
+.range-resources-description-content {
+    font-size: 1rem;
+    font-weight: 300;
+    text-align: justify;
+    padding: 0 7rem 0 7rem;
+    margin: 0;
+}
+
+/* Range Gun Section */
+.range-gun-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.range-gun-heading {
+    font-size: 3rem;
+    background-color: #1f2937;
+    color: #FFDE33;
+    text-transform: uppercase;
+    padding: 0.5rem 1rem;
+    box-shadow: 0px 0px 25px 0px rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    font-weight: 900;
+    margin: 0;
+}
+.range-gun-description {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* Range Gun Cards Section */
+.range-gun-cards-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5rem;
+    padding-bottom: 10rem;
+}
+.range-gun-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5rem;
+}
+.range-gun-card-reversal {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 5rem;
+}
+.range-gun-image {
+    flex-shrink: 0;
+    width: 500px;
+    height: 700px;
+    border-radius: 1rem;
+}
+.range-gun-card-description-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.range-gun-card-description-container-reversal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.range-gun-description-heading {
+    color: #FFDE33;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+}
+.range-gun-description-content {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+}
+.range-gun-description-heading-reversal {
+    color: #FFDE33;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+}
+.range-gun-description-content-reversal {
+    font-size: 1rem;
+    font-weight: 300;
+    text-align: right;
+    margin: 0;
+}

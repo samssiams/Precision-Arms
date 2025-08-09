@@ -1,0 +1,113 @@
+.voting-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Align to the left */
+    margin-top: 1rem;
+}
+
+.vote-circle {
+    display: flex;
+    align-items: center;
+    background-color: #e9e8e8; /* Default background color for the circular container */
+    border-radius: 25px; /* Adjust border-radius to make it circular */
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+.vote-circle.upvote-container {
+    margin-right: 0.5rem; /* Space between upvote and downvote containers */
+}
+
+.vote-circle.downvote-container {
+    margin-left: 0.5rem; /* Space between upvote and downvote containers */
+}
+
+.divider {
+    width: 1px;
+    height: 24px; /* Adjust height as needed */
+    background-color: #ccc; /* Divider color */
+    margin: 0 10px; /* Add space around the divider */
+}
+
+.vote-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+.vote-icon {
+    width: 16px; /* Adjust size as needed */
+    height: 16px; /* Adjust size as needed */
+    transition: filter 0.3s; /* Smooth transition for filter */
+}
+
+.vote-count {
+    margin: 0 0.5rem;
+    font-size: 1.2rem;
+    color: #1F2937; /* Dark color for vote count */
+    transition: color 0.3s; /* Smooth transition for text color */
+}
+
+/* Change the entire container background and icon colors when upvoted */
+.vote-circle.upvoted {
+    background-color: #FFDE33; /* Yellow background color */
+}
+
+.vote-circle.downvoted {
+    background-color: #1F2937; /* Dark background color */
+}
+
+.vote-circle.upvoted .vote-icon {
+    filter: invert(36%) sepia(22%) saturate(245%) hue-rotate(173deg) brightness(91%) contrast(89%); /* Custom color for upvote icon */
+}
+
+.vote-circle.downvoted .vote-icon {
+    filter: invert(1); /* White icons for downvoted */
+}
+
+.vote-circle.upvoted .vote-count {
+    color: #1F2937; /* Dark color for upvoted count */
+}
+
+.vote-circle.downvoted .vote-count {
+    color: #fff; /* White vote count color */
+}
+
+.vote-btn.upvote.clicked img {
+    filter: invert(36%) sepia(22%) saturate(245%) hue-rotate(173deg) brightness(91%) contrast(89%); /* Custom color for upvote icon */
+}
+
+.vote-btn.downvote.clicked img {
+    filter: invert(1); /* White icons for downvoted */
+}
+
+.not-logged-in .vote-btn {
+    cursor: not-allowed;
+}
+
+.not-logged-in .vote-circle {
+    background-color: #e9e8e8; /* Background color for not logged in users */
+}
+
+.not-logged-in .vote-icon {
+    filter: invert(0); /* No change for icons */
+}
+
+.not-logged-in .vote-count {
+    color: #000; /* Black vote count color */
+}
+
+/* Remove hover effect for not-logged-in state */
+.not-logged-in .vote-btn:hover img {
+    filter: none; /* Prevent icon color change on hover when not logged in */
+}
+
+/* Remove hover effect for downvote */
+.vote-btn.downvote:hover img {
+    filter: none; /* Ensure no color change on hover for downvote */
+}

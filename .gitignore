@@ -1,0 +1,37 @@
+# Configuration files with sensitive data
+config.php
+*.env
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Upload directories (if they contain sensitive data)
+uploads/profile_pictures/
+
+# Database files
+*.sql
+*.db 

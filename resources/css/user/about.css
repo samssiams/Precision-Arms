@@ -1,0 +1,65 @@
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+.about-title {
+    text-align: center;
+    padding: 20px;
+    margin-top: 130px;
+    margin-bottom: 20px;
+    font-size: 5rem;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+.developer-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+.developer  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.name {
+    font-size: 2rem;
+    font-weight: 500;
+    margin: 0;
+}
+.role {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin: 0;
+}
+.last-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 30rem 10rem 30rem;
+    gap: 1rem;
+}
+.major {
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: 900;
+    margin: 0;
+}
+.section {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin: 0;
+}
+.line {
+    width: 50%;
+    height: 1px;
+    background-color: #ffffff;
+    margin: 0;
+}

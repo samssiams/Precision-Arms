@@ -1,0 +1,70 @@
+.main-container {
+    margin: 12rem 40rem 14.3rem 40rem;
+    box-shadow: 0px 0px 25px 0px rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    background-color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 3rem;
+}
+.option-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid;
+    border-radius: 0.5rem;
+}
+.premium-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+.option-premium {
+    border-color: #FFDE33;
+    background-color: #35404e;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.option-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+.option-description {
+    margin: 0;
+}
+.option-price {
+    margin: 0;
+}
+.option-verified {
+    border-color: #4b5563;
+}
+.subscribe-button-container {
+    display: flex;
+    justify-content: center;
+}
+.subscribe-button {
+    background-color: white;
+    color: black;
+    padding: 0.75rem 2rem;
+    border-radius: 9999px;
+    font-size: 1.125rem;
+    font-weight: bold;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.subscribe-button:hover {
+    background-color: #FFDE33;
+}
